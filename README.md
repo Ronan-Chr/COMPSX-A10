@@ -2,6 +2,9 @@
 
 A REST API for managing tasks with user authentication, built with Node.js, Express, and SQLite.
 
+## RENDER DEPLOYMENT LINK
+Link - https://compsx-a10.onrender.com/
+
 ## Features
 
 - User registration and authentication
