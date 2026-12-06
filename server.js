@@ -84,6 +84,18 @@ app.get('/', (req, res) => {
     });
 });
 
+// API info endpoint
+app.get('/api/info', (req, res) => {
+    res.json({
+        name: 'Task Management API',
+        version: '1.0.0',
+        description: 'REST API for managing tasks with JWT authentication',
+        environment: process.env.NODE_ENV,
+        uptime: process.uptime(),
+        timestamp: new Date().toISOString()
+    });
+});
+
 // AUTHENTICATION ROUTES
 
 // POST /api/register - Register new user
